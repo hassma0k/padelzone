@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
     <title>احجز · بادل زون · Padel Zone</title>
     <meta name="description" content="بادل زون: شوف الملعبين الحين واحجز بثواني باسمك ورقم جوالك، بدون حساب.">
     <meta property="og:type" content="website">
@@ -14,6 +14,7 @@
     <meta name="theme-color" content="#0B0F0C">
     <meta name="apple-itunes-app" content="app-id=6836632989">
     <link rel="apple-touch-icon" href="/padelzone/apple-touch-icon.png">
+    <style>html,body{background:#0A0E0B}.pz-spin{width:28px;height:28px;border-radius:50%;border:3px solid #243028;border-top-color:#C6F432;animation:pzs .8s linear infinite}@keyframes pzs{to{transform:rotate(360deg)}}</style>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       /* These styles make the body full-height */
@@ -38,10 +39,15 @@
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
     <noscript>
-      You need to enable JavaScript to run this app.
+      شغّل JavaScript في المتصفح لفتح صفحة الحجز. · Please enable JavaScript to book.
     </noscript>
     <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/padelzone/book/_expo/static/js/web/entry-93fc9e9004953f92db65f140e453d57f.js" defer></script>
+    <div id="root"><div id="pz-boot" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0A0E0B;color:#EEF3EC;font:600 17px system-ui,Tahoma,sans-serif">
+      <img src="/padelzone/icons/icon-192.png" width="84" height="84" alt="" style="border-radius:20px">
+      <div>بادل زون · Padel Zone</div>
+      <div class="pz-spin"></div>
+      <div style="font-weight:400;font-size:14px;color:#9AA89F">جاري تحميل المواعيد… · Loading…</div>
+    </div></div>
+  <script src="/padelzone/book/_expo/static/js/web/entry-9877ba95d66761d7b23d972f4f7dd622.js" defer></script>
 </body>
 </html>
