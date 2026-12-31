@@ -1,0 +1,159 @@
+<!doctype html>
+<!-- data-stage: "soon" = Google has not approved the first version yet (steps 2 and 3 locked);
+     "open" = the closed test is live, all three steps work; "live" = public on Google Play (one button, no steps). -->
+<html lang="ar" dir="rtl" data-stage="soon">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بادل زون على أندرويد · Padel Zone</title>
+<meta name="description" content="انضم لتجربة تطبيق بادل زون على أندرويد بثلاث خطوات مجانية، أو احجز الحين من الموقع.">
+<link rel="canonical" href="https://hassma0k.github.io/padelzone/android.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="بادل زون · Padel Zone">
+<meta property="og:title" content="بادل زون على أندرويد">
+<meta property="og:description" content="ثلاث خطوات مجانية من Google لتجربة التطبيق، أو احجز الحين من الموقع.">
+<meta property="og:image" content="https://hassma0k.github.io/padelzone/icons/icon-512.png">
+<meta name="theme-color" content="#0B0F0C">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#0B0F0C;--card:#121914;--card2:#18211b;--fg:#EEF3EC;--dim:#A6B2A9;--line:#243028;--lime:#C6F432;--ink:#0B0F0C;--amber:#FFBA4D}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Readex Pro",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 14px) max(18px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 28px) max(18px,env(safe-area-inset-left))}
+.top{display:flex;align-items:center;gap:12px}
+.top img{width:44px;height:44px;border-radius:12px;display:block}
+.top .name{flex:1;font-weight:700;font-size:20px}
+.lang{border:1px solid var(--line);background:var(--card2);color:var(--fg);font:inherit;font-weight:600;font-size:14px;border-radius:999px;padding:7px 14px;min-height:40px;cursor:pointer}
+.pill{display:inline-block;background:rgba(198,244,50,.12);border:1px solid rgba(198,244,50,.35);color:var(--lime);border-radius:999px;font-size:13px;font-weight:600;padding:4px 12px;margin-top:26px}
+h1{font-size:30px;line-height:1.25;margin:12px 0 6px}
+h2{font-size:18px;margin:0 0 6px}
+p{margin:0}
+.sub{color:var(--dim);margin-bottom:18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;border-radius:15px;font-weight:700;font-size:17px;background:var(--lime);color:var(--ink)}
+.btn.alt{background:var(--card2);color:var(--fg);border:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:12px}
+.card p,.card li{color:var(--dim)}
+.card .btn{margin-top:12px}
+.now{border-color:rgba(198,244,50,.35)}
+.wait{border-color:rgba(255,186,77,.45)}
+.wait p{color:var(--amber)}
+ol{list-style:none;margin:0;padding:0}
+ul{margin:6px 0 0;padding-inline-start:20px}
+.step{display:flex;gap:12px;align-items:flex-start}
+.n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--lime);color:var(--ink);font-weight:700;display:grid;place-items:center}
+.step>div{flex:1;min-width:0}
+.where{font-size:12.5px;text-align:center;margin-top:6px}
+.lock{margin-top:12px;min-height:50px;border-radius:15px;border:1px dashed #3a4a40;color:var(--dim);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px}
+section{margin-top:26px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:10px}
+summary{cursor:pointer;font-weight:600;min-height:28px}
+details p{color:var(--dim);margin-top:8px}
+footer{margin-top:30px;text-align:center;font-size:13px;color:var(--dim)}
+footer nav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+[data-stage="soon"] .open,[data-stage="live"] .open,[data-stage="live"] .soon,[data-stage="live"] .test,[data-stage="open"] .soon,[data-stage="soon"] .live,[data-stage="open"] .live{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a href="./" aria-label="بادل زون"><img src="icons/icon-192.png" alt="" width="44" height="44"></a>
+    <a class="name" href="./" data-ar="بادل زون" data-en="Padel Zone">بادل زون</a>
+    <button class="lang" id="lang" type="button">English</button>
+  </header>
+
+  <main>
+    <span class="pill test" data-ar="نسخة أندرويد التجريبية" data-en="Android test version">نسخة أندرويد التجريبية</span>
+    <h1 data-ar="بادل زون على أندرويد" data-en="Padel Zone on Android">بادل زون على أندرويد</h1>
+    <p class="sub test" data-ar="ثلاث خطوات قصيرة ومجانية، كلها في صفحات Google." data-en="Three short, free steps, all on Google pages.">ثلاث خطوات قصيرة ومجانية، كلها في صفحات Google.</p>
+
+    <div class="card now">
+      <h2 data-ar="تبي تحجز الحين؟" data-en="Want to book right now?">تبي تحجز الحين؟</h2>
+      <p data-ar="الحجز شغّال من الموقع على أي جوال، بدون تحميل." data-en="Booking works on the website on any phone, nothing to install.">الحجز شغّال من الموقع على أي جوال، بدون تحميل.</p>
+      <a class="btn" id="book" href="book/"><span data-ar="احجز من الموقع" data-en="Book on the website">احجز من الموقع</span></a>
+    </div>
+
+    <div class="live card">
+      <h2 data-ar="التطبيق متوفر للجميع" data-en="The app is open to everyone">التطبيق متوفر للجميع</h2>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.hassma0k.padelzone" rel="noopener"><span data-ar="حمّله من Google Play" data-en="Get it on Google Play">حمّله من Google Play</span></a>
+    </div>
+
+    <div class="card wait soon"><p data-ar="نجهّز النسخة الأولى مع Google. انضم للمجموعة من اليوم، والخطوتان ٢ و٣ تفتح هنا بعد موافقة Google." data-en="The first version is on its way to Google. Join the group today; steps 2 and 3 open here once Google approves it.">نجهّز النسخة الأولى مع Google. انضم للمجموعة من اليوم، والخطوتان ٢ و٣ تفتح هنا بعد موافقة Google.</p></div>
+
+    <ol class="test">
+      <li class="card step"><span class="n" data-ar="١" data-en="1">١</span><div>
+        <h2 data-ar="انضم لمجموعة المختبِرين" data-en="Join the testers group">انضم لمجموعة المختبِرين</h2>
+        <p data-ar="استخدم نفس حساب Google الموجود في متجر Play على جوالك، ثم اضغط Join group (انضمام)." data-en="Use the same Google account as the Play Store on your phone, then tap Join group.">استخدم نفس حساب Google الموجود في متجر Play على جوالك، ثم اضغط Join group (انضمام).</p>
+        <a class="btn" href="https://groups.google.com/g/android-testers-ar-en" target="_blank" rel="noopener"><span data-ar="انضم للمجموعة" data-en="Join the group">انضم للمجموعة</span></a>
+        <p class="where" dir="ltr">groups.google.com</p>
+      </div></li>
+      <li class="card step"><span class="n" data-ar="٢" data-en="2">٢</span><div>
+        <h2 data-ar="اقبل الدعوة" data-en="Accept the invitation">اقبل الدعوة</h2>
+        <p data-ar="اضغط الزر الأزرق Become a tester (أن تصبح مختبِراً)." data-en="Tap the blue button Become a tester.">اضغط الزر الأزرق Become a tester (أن تصبح مختبِراً).</p>
+        <div class="open"><a class="btn" href="https://play.google.com/apps/testing/com.hassma0k.padelzone" target="_blank" rel="noopener"><span data-ar="افتح الدعوة" data-en="Open the invitation">افتح الدعوة</span></a><p class="where" dir="ltr">play.google.com</p></div>
+        <div class="soon lock" data-ar="تفتح بعد موافقة Google" data-en="Opens once Google approves">تفتح بعد موافقة Google</div>
+      </div></li>
+      <li class="card step"><span class="n" data-ar="٣" data-en="3">٣</span><div>
+        <h2 data-ar="حمّل بادل زون من Google Play" data-en="Install Padel Zone from Google Play">حمّل بادل زون من Google Play</h2>
+        <p data-ar="مثل أي تطبيق ثاني، من المتجر نفسه." data-en="Like any other app, from the store itself.">مثل أي تطبيق ثاني، من المتجر نفسه.</p>
+        <div class="open"><a class="btn" href="https://play.google.com/store/apps/details?id=com.hassma0k.padelzone" target="_blank" rel="noopener"><span data-ar="حمّل التطبيق" data-en="Install the app">حمّل التطبيق</span></a><p class="where" dir="ltr">play.google.com</p></div>
+        <div class="soon lock" data-ar="تفتح بعد موافقة Google" data-en="Opens once Google approves">تفتح بعد موافقة Google</div>
+      </div></li>
+    </ol>
+
+    <section class="test">
+      <div class="card">
+        <h2 data-ar="خلّه عندك ١٤ يوم" data-en="Keep it for 14 days">خلّه عندك ١٤ يوم</h2>
+        <p data-ar="Google تطلب بقاء المختبِرين ١٤ يوم متواصلة قبل فتح التطبيق للجميع. أبقِه على جوالك واستخدمه لحجوزاتك." data-en="Google asks testers to stay for 14 days in a row before the app can open to everyone. Keep it on your phone and use it for your bookings.">Google تطلب بقاء المختبِرين ١٤ يوم متواصلة قبل فتح التطبيق للجميع. أبقِه على جوالك واستخدمه لحجوزاتك.</p>
+      </div>
+      <div class="card">
+        <h2 data-ar="هل هذا آمن؟" data-en="Is this safe?">هل هذا آمن؟</h2>
+        <ul>
+          <li data-ar="كل خطوة تفتح صفحة من Google فقط." data-en="Every step opens a Google page only.">كل خطوة تفتح صفحة من Google فقط.</li>
+          <li data-ar="ما نطلب كلمة مرور ولا بطاقة، ولا نرسل ملف تثبيت. الدفع في الملعب." data-en="We never ask for a password or a card, and never send an install file. You pay at the venue.">ما نطلب كلمة مرور ولا بطاقة، ولا نرسل ملف تثبيت. الدفع في الملعب.</li>
+          <li data-ar="أعضاء المجموعة ما يشوفون بعض. نحن فقط نرى بريدك لأننا ندير المجموعة." data-en="Members cannot see each other. Only we can see your email, because we manage the group.">أعضاء المجموعة ما يشوفون بعض. نحن فقط نرى بريدك لأننا ندير المجموعة.</li>
+          <li data-ar="تقدر تخرج متى ما تبي." data-en="You can leave at any time.">تقدر تخرج متى ما تبي.</li>
+        </ul>
+      </div>
+      <details><summary data-ar="تظهر رسالة App not available" data-en="It says App not available">تظهر رسالة App not available</summary><p data-ar="السبب غالباً حساب Google مختلف. استخدم نفس الحساب في الخطوات الثلاث وفي متجر Play، وانتظر بضع دقائق بعد الانضمام للمجموعة." data-en="This is usually a different Google account. Use the same one in all three steps and in the Play Store, and wait a few minutes after joining the group.">السبب غالباً حساب Google مختلف. استخدم نفس الحساب في الخطوات الثلاث وفي متجر Play، وانتظر بضع دقائق بعد الانضمام للمجموعة.</p></details>
+      <details><summary data-ar="ما ألقى التطبيق في بحث المتجر" data-en="I cannot find the app in store search">ما ألقى التطبيق في بحث المتجر</summary><p data-ar="ما يظهر في البحث أثناء التجربة. افتحه من زر الخطوة ٣." data-en="It does not appear in search during the test. Open it with the button in step 3.">ما يظهر في البحث أثناء التجربة. افتحه من زر الخطوة ٣.</p></details>
+    </section>
+
+    <section>
+      <a class="btn alt" href="https://apps.apple.com/app/id6836632989" rel="noopener"><span data-ar="عندك آيفون؟ حمّله من App Store" data-en="On iPhone? Get it on the App Store">عندك آيفون؟ حمّله من App Store</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <nav>
+      <a href="./" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="privacy.html" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a>
+      <a href="support.html" data-ar="الدعم" data-en="Support">الدعم</a>
+    </nav>
+    <div data-ar="Android وGoogle Play علامتان تجاريتان لشركة Google LLC." data-en="Android and Google Play are trademarks of Google LLC.">Android وGoogle Play علامتان تجاريتان لشركة Google LLC.</div>
+  </footer>
+</div>
+<script>
+(function () {
+  var KEY = 'padelzone.site.lang';
+  var btn = document.getElementById('lang');
+  function apply(l) {
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-ar]').forEach(function (el) { el.textContent = el.getAttribute('data-' + l); });
+    btn.textContent = l === 'ar' ? 'English' : 'العربية';
+    document.getElementById('book').href = 'book/?lang=' + l;
+    document.title = l === 'ar' ? 'بادل زون على أندرويد · Padel Zone' : 'Padel Zone on Android · بادل زون';
+    try { localStorage.setItem(KEY, l); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  apply(saved === 'en' ? 'en' : 'ar');
+  btn.addEventListener('click', function () { apply(document.documentElement.lang === 'ar' ? 'en' : 'ar'); });
+})();
+</script>
+</body>
+</html>
