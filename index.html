@@ -1,5 +1,6 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<!-- data-stage: same meaning as in android.html ("soon" / "open" / "live"); change both files together. -->
+<html lang="ar" dir="rtl" data-stage="soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -38,6 +39,7 @@ h1{font-size:34px;line-height:1.2;margin:18px 0 6px}
 .stores .btn{font-size:15px;min-height:58px}
 .two{display:flex;flex-direction:column;align-items:flex-start;line-height:1.25;text-align:start}
 .two b{font-size:16px}.two small{font-size:12.5px;font-weight:500;color:var(--dim)}
+h1,.sub,.note{text-wrap:balance}
 .note{font-size:13px;color:var(--dim);text-align:center;margin:10px 0 0}
 section{margin-top:26px}
 h2{font-size:18px;margin:0 0 12px}
@@ -58,6 +60,16 @@ h2{font-size:18px;margin:0 0 12px}
 footer{margin-top:30px;text-align:center;font-size:13px;color:var(--dim)}
 footer nav{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin-bottom:8px}
 footer a{color:var(--dim)}
+.app{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;margin:0 0 4px}
+.app svg{width:24px;height:24px;flex:none;color:var(--lime)}
+.card+.card{margin-top:10px}
+.card .btn{margin-top:14px;min-height:52px;font-size:16px}
+.card p{margin:0;color:var(--dim);font-size:15px}
+.steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;align-items:center;gap:12px;font-weight:500}
+.steps i{font-style:normal;flex:none;width:30px;height:30px;border-radius:50%;background:var(--lime);color:var(--ink);font-weight:700;display:grid;place-items:center}
+.soonnote{margin-top:12px!important;color:#FFBA4D!important;font-size:14px!important}
+[data-stage="soon"] .live,[data-stage="open"] .live,[data-stage="open"] .soon,[data-stage="live"] .soon,[data-stage="live"] .test{display:none!important}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -86,7 +98,7 @@ footer a{color:var(--dim)}
         </a>
         <a class="btn secondary" href="android.html" id="android">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.4.4 0 0 0-.69-.4l-1.87 3.23A11.4 11.4 0 0 0 12 8.1c-1.75 0-3.4.37-4.88 1.03L5.25 5.9a.4.4 0 0 0-.69.4L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
-          <span class="two"><b data-ar="أندرويد" data-en="Android">أندرويد</b><small data-ar="انضم للتجربة" data-en="Join the test">انضم للتجربة</small></span>
+          <span class="two"><b data-ar="أندرويد" data-en="Android">أندرويد</b><small class="test" data-ar="انضم للتجربة" data-en="Join the test">انضم للتجربة</small><small class="live">Google Play</small></span>
         </a>
       </div>
       <p class="note" data-ar="بدون حساب وبدون دفع مسبق. يتأكد حجزك فوراً ويوصلك رقم حجز." data-en="No account and no prepayment. Your booking is confirmed at once with a booking number.">بدون حساب وبدون دفع مسبق. يتأكد حجزك فوراً ويوصلك رقم حجز.</p>
@@ -107,6 +119,28 @@ footer a{color:var(--dim)}
         <div class="price"><span data-ar="ساعة" data-en="1 hour">ساعة</span><b data-ar="٧٠ ريال" data-en="70 SAR">٧٠ ريال</b></div>
         <div class="price"><span data-ar="ساعة ونص" data-en="1.5 hours">ساعة ونص</span><b data-ar="٩٠ ريال" data-en="90 SAR">٩٠ ريال</b></div>
         <div class="price"><span data-ar="ساعتين" data-en="2 hours">ساعتين</span><b data-ar="١١٠ ريال" data-en="110 SAR">١١٠ ريال</b></div>
+      </div>
+    </section>
+
+    <section id="apps">
+      <h2 data-ar="حمّل التطبيق" data-en="Get the app">حمّل التطبيق</h2>
+      <div class="card">
+        <div class="app"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.5 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9s-1.9-.9-3.2-.8c-1.6 0-3.1.9-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8 2.1-1.2 2.9-2.4c.9-1.3 1.3-2.6 1.3-2.7 0 0-2.4-.9-2.4-3.6zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.1 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span data-ar="آيفون" data-en="iPhone">آيفون</span></div>
+        <p data-ar="جاهز في App Store. حمّله وابدأ الحجز." data-en="Ready on the App Store. Install it and start booking.">جاهز في App Store. حمّله وابدأ الحجز.</p>
+        <a class="btn secondary" href="https://apps.apple.com/app/id6836632989" rel="noopener"><span data-ar="حمّله من App Store" data-en="Get it on the App Store">حمّله من App Store</span></a>
+      </div>
+      <div class="card">
+        <div class="app"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.4.4 0 0 0-.69-.4l-1.87 3.23A11.4 11.4 0 0 0 12 8.1c-1.75 0-3.4.37-4.88 1.03L5.25 5.9a.4.4 0 0 0-.69.4L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg><span data-ar="أندرويد" data-en="Android">أندرويد</span></div>
+        <p class="test" data-ar="نسخة تجريبية مجانية بثلاث خطوات:" data-en="A free test version in three steps:">نسخة تجريبية مجانية بثلاث خطوات:</p>
+        <p class="live" data-ar="جاهز في Google Play. حمّله وابدأ الحجز." data-en="Ready on Google Play. Install it and start booking.">جاهز في Google Play. حمّله وابدأ الحجز.</p>
+        <ol class="steps test">
+          <li><i data-ar="١" data-en="1">١</i><span data-ar="انضم لمجموعة المختبِرين" data-en="Join the testers group">انضم لمجموعة المختبِرين</span></li>
+          <li><i data-ar="٢" data-en="2">٢</i><span data-ar="اقبل الدعوة من Google" data-en="Accept the invitation from Google">اقبل الدعوة من Google</span></li>
+          <li><i data-ar="٣" data-en="3">٣</i><span data-ar="حمّل التطبيق من Google Play" data-en="Install the app from Google Play">حمّل التطبيق من Google Play</span></li>
+        </ol>
+        <p class="soonnote soon" data-ar="الخطوة ١ متاحة الحين، و٢ و٣ تفتح بعد موافقة Google. وحتى ذلك الوقت احجز من الموقع." data-en="Step 1 is open now; 2 and 3 open once Google approves. Until then, book on the website.">الخطوة ١ متاحة الحين، و٢ و٣ تفتح بعد موافقة Google. وحتى ذلك الوقت احجز من الموقع.</p>
+        <a class="btn secondary test" href="android.html"><span data-ar="ابدأ الخطوات" data-en="Start the steps">ابدأ الخطوات</span></a>
+        <a class="btn secondary live" href="https://play.google.com/store/apps/details?id=com.hassma0k.padelzone" rel="noopener"><span data-ar="حمّله من Google Play" data-en="Get it on Google Play">حمّله من Google Play</span></a>
       </div>
     </section>
 
@@ -151,7 +185,7 @@ footer a{color:var(--dim)}
       <a href="terms.html" data-ar="الشروط" data-en="Terms">الشروط</a>
       <a href="support.html" data-ar="الدعم" data-en="Support">الدعم</a>
     </nav>
-    <div>© 2026 Padel Zone</div>
+    <div>© 2027 Padel Zone</div>
   </footer>
 </div>
 <script>
